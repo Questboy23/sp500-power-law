@@ -32,3 +32,5 @@ date,portfolio,action,ticker,dollars,note
 2026-12-02,SYSTEM,SCHEDULE buy +5 trading days,SN,0.0,rule I3
 2026-12-02,SHADOW,SELL index deletion,AES,17.76,
 2026-12-02,SHADOW,SCHEDULE buy +5 trading days,SN,0.0,rule I3
+2026-12-03,SYSTEM,SELL index deletion,TECH,17.34,
+2026-12-03,SHADOW,SELL index deletion,TECH,17.56,

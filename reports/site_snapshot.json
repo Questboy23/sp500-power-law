@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T22:30:11",
+ "generated_at": "2026-12-03T17:30:13",
  "data_grade": "free-data grade (CRSP extract via Kaggle re-upload, 1926-2024; Yahoo 2025+; FIAM/JKP characteristics 2000-2023; SEC EDGAR)",
  "verdict": {
   "headline": "Nothing beat the S&P 500 well enough to use, so the system holds the S&P 500.",
@@ -3456,9 +3456,9 @@
  "live": {
   "started": true,
   "start_date": "2026-09-30",
-  "last_mark": "2026-12-02",
-  "trading_days": 44,
-  "weights_asof": "01-Dec-2026",
+  "last_mark": "2026-12-03",
+  "trading_days": 45,
+  "weights_asof": "02-Dec-2026",
   "marks": [
    {
     "date": "2026-09-30",
@@ -3819,27 +3819,35 @@
     "VOO": 96905.23,
     "SP500TR": 96917.62,
     "TOM": 95737.3
+   },
+   {
+    "date": "2026-12-03",
+    "SYSTEM": 96832.14,
+    "SHADOW": 96989.3,
+    "VOO": 96949.46,
+    "SP500TR": 96986.2,
+    "TOM": 95796.24
    }
   ],
   "returns": {
-   "SYSTEM": -0.03225,
-   "SHADOW": -0.030387,
-   "VOO": -0.030948,
-   "SP500TR": -0.030824
+   "SYSTEM": -0.031679,
+   "SHADOW": -0.030107,
+   "VOO": -0.030505,
+   "SP500TR": -0.030138
   },
   "vs_voo": {
-   "SYSTEM": -0.001302,
-   "SHADOW": 0.00056
+   "SYSTEM": -0.001173,
+   "SHADOW": 0.000398
   },
   "values": {
-   "SYSTEM": 96775.02,
-   "SHADOW": 96961.26,
-   "VOO": 96905.23,
-   "SP500TR": 96917.62
+   "SYSTEM": 96832.14,
+   "SHADOW": 96989.3,
+   "VOO": 96949.46,
+   "SP500TR": 96986.2
   },
   "costs": {
-   "SYSTEM": 0.46299,
-   "SHADOW": 0.452216,
+   "SYSTEM": 0.480333,
+   "SHADOW": 0.469778,
    "VOO": 0.0,
    "TOM": 28.544384
   },
@@ -3854,8 +3862,8 @@
    "TOM": {}
   },
   "n_holdings": {
-   "SYSTEM": 502,
-   "SHADOW": 502,
+   "SYSTEM": 501,
+   "SHADOW": 501,
    "VOO": 1,
    "TOM": 1
   },
@@ -4123,6 +4131,22 @@
     "ticker": "SN",
     "dollars": 0.0,
     "note": "rule I3"
+   },
+   {
+    "date": "2026-12-03",
+    "portfolio": "SYSTEM",
+    "action": "SELL index deletion",
+    "ticker": "TECH",
+    "dollars": 17.34,
+    "note": null
+   },
+   {
+    "date": "2026-12-03",
+    "portfolio": "SHADOW",
+    "action": "SELL index deletion",
+    "ticker": "TECH",
+    "dollars": 17.56,
+    "note": null
    }
   ],
   "shadow_info": {
@@ -4147,13 +4171,13 @@
   },
   "tom": {
    "start_date": "2026-10-05",
-   "trading_days": 41,
-   "value": 95737.3,
-   "return": -0.042627,
-   "voo_same_period": -0.046538,
-   "vs_voo": 0.003911
+   "trading_days": 42,
+   "value": 95796.24,
+   "return": -0.042038,
+   "voo_same_period": -0.046103,
+   "vs_voo": 0.004065
   },
-  "system_vs_sp500tr": -0.001426,
+  "system_vs_sp500tr": -0.001541,
   "shadow_tilts": {
    "most_overweight": {
     "APO": 1.125,
