@@ -1,6 +1,6 @@
 # Can simple rules beat the S&P 500? A pre-registered factor search
 
-**Reed Ostrov, Denison University. Live at [reedsmoneymaker23.com/sp500](https://reedsmoneymaker23.com/sp500).**
+**Reed Ostrov, Denison University.**
 
 ## Question
 
