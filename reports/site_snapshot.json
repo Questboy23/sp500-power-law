@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T22:47:16",
+ "generated_at": "2026-12-07T17:30:12",
  "data_grade": "free-data grade (CRSP extract via Kaggle re-upload, 1926-2024; Yahoo 2025+; FIAM/JKP characteristics 2000-2023; SEC EDGAR)",
  "verdict": {
   "headline": "Nothing beat the S&P 500 well enough to use, so the system holds the S&P 500.",
@@ -3456,9 +3456,9 @@
  "live": {
   "started": true,
   "start_date": "2026-09-30",
-  "last_mark": "2026-12-04",
-  "trading_days": 46,
-  "weights_asof": "03-Dec-2026",
+  "last_mark": "2026-12-07",
+  "trading_days": 47,
+  "weights_asof": "04-Dec-2026",
   "marks": [
    {
     "date": "2026-09-30",
@@ -3835,23 +3835,31 @@
     "VOO": 95506.95,
     "SP500TR": 95575.05,
     "TOM": 94361.31
+   },
+   {
+    "date": "2026-12-07",
+    "SYSTEM": 94446.03,
+    "SHADOW": 94615.85,
+    "VOO": 94582.37,
+    "SP500TR": 94606.83,
+    "TOM": 93447.82
    }
   ],
   "returns": {
-   "SYSTEM": -0.045799,
-   "SHADOW": -0.044228,
-   "VOO": -0.04493,
-   "SP500TR": -0.044249
+   "SYSTEM": -0.05554,
+   "SHADOW": -0.053841,
+   "VOO": -0.054176,
+   "SP500TR": -0.053932
   },
   "vs_voo": {
-   "SYSTEM": -0.000868,
-   "SHADOW": 0.000702
+   "SYSTEM": -0.001363,
+   "SHADOW": 0.000335
   },
   "values": {
-   "SYSTEM": 95420.12,
-   "SHADOW": 95577.19,
-   "VOO": 95506.95,
-   "SP500TR": 95575.05
+   "SYSTEM": 94446.03,
+   "SHADOW": 94615.85,
+   "VOO": 94582.37,
+   "SP500TR": 94606.83
   },
   "costs": {
    "SYSTEM": 0.480333,
@@ -4197,13 +4205,13 @@
   },
   "tom": {
    "start_date": "2026-10-05",
-   "trading_days": 43,
-   "value": 94361.31,
-   "return": -0.056387,
-   "voo_same_period": -0.060296,
-   "vs_voo": 0.003909
+   "trading_days": 44,
+   "value": 93447.82,
+   "return": -0.065522,
+   "voo_same_period": -0.069393,
+   "vs_voo": 0.003871
   },
-  "system_vs_sp500tr": -0.001549,
+  "system_vs_sp500tr": -0.001608,
   "shadow_tilts": {
    "most_overweight": {
     "APO": 1.125,
