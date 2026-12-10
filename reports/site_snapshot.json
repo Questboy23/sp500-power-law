@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T22:30:18",
+ "generated_at": "2026-12-09T19:30:34",
  "data_grade": "free-data grade (CRSP extract via Kaggle re-upload, 1926-2024; Yahoo 2025+; FIAM/JKP characteristics 2000-2023; SEC EDGAR)",
  "verdict": {
   "headline": "Nothing beat the S&P 500 well enough to use, so the system holds the S&P 500.",
@@ -3456,9 +3456,9 @@
  "live": {
   "started": true,
   "start_date": "2026-09-30",
-  "last_mark": "2026-12-08",
-  "trading_days": 48,
-  "weights_asof": "07-Dec-2026",
+  "last_mark": "2026-12-09",
+  "trading_days": 49,
+  "weights_asof": "08-Dec-2026",
   "marks": [
    {
     "date": "2026-09-30",
@@ -3851,59 +3851,55 @@
     "VOO": 95008.99,
     "SP500TR": 95061.13,
     "TOM": 93869.32
+   },
+   {
+    "date": "2026-12-09",
+    "SYSTEM": 94907.64,
+    "SHADOW": 95057.61,
+    "VOO": 95037.53,
+    "SP500TR": 95075.23,
+    "TOM": 93897.52
    }
   ],
   "returns": {
-   "SYSTEM": -0.051072,
-   "SHADOW": -0.049365,
-   "VOO": -0.04991,
-   "SP500TR": -0.049389
+   "SYSTEM": -0.050924,
+   "SHADOW": -0.049424,
+   "VOO": -0.049625,
+   "SP500TR": -0.049248
   },
   "vs_voo": {
-   "SYSTEM": -0.001162,
-   "SHADOW": 0.000545
+   "SYSTEM": -0.001299,
+   "SHADOW": 0.000201
   },
   "values": {
-   "SYSTEM": 94892.8,
-   "SHADOW": 95063.54,
-   "VOO": 95008.99,
-   "SP500TR": 95061.13
+   "SYSTEM": 94907.64,
+   "SHADOW": 95057.61,
+   "VOO": 95037.53,
+   "SP500TR": 95075.23
   },
   "costs": {
-   "SYSTEM": 0.480333,
-   "SHADOW": 0.469778,
+   "SYSTEM": 0.512265,
+   "SHADOW": 0.50176,
    "VOO": 0.0,
    "TOM": 37.980515
   },
   "pending_adds": {
    "SYSTEM": {
-    "SN": "2026-12-02",
-    "RKT": "2026-12-04",
-    "SMDS": "2026-12-08"
+    "RKT": "2026-12-04"
    },
    "SHADOW": {
-    "SN": "2026-12-02",
-    "RKT": "2026-12-04",
-    "SMDS": "2026-12-08"
+    "RKT": "2026-12-04"
    },
    "VOO": {},
    "TOM": {}
   },
   "n_holdings": {
-   "SYSTEM": 501,
-   "SHADOW": 501,
+   "SYSTEM": 502,
+   "SHADOW": 502,
    "VOO": 1,
    "TOM": 1
   },
   "trades": [
-   {
-    "date": "2026-09-30",
-    "portfolio": "ALL",
-    "action": "INIT",
-    "ticker": null,
-    "dollars": 100000.0,
-    "note": "SYSTEM = S&P 500 + rule I3; SHADOW = LIVE_SHADOW (failed gate)"
-   },
    {
     "date": "2026-09-30",
     "portfolio": "SHADOW",
@@ -4207,6 +4203,22 @@
     "ticker": "SMDS",
     "dollars": 0.0,
     "note": "rule I3"
+   },
+   {
+    "date": "2026-12-09",
+    "portfolio": "SYSTEM",
+    "action": "BUY index addition (+5d)",
+    "ticker": "SN",
+    "dollars": 31.93,
+    "note": "first seen 2026-12-02"
+   },
+   {
+    "date": "2026-12-09",
+    "portfolio": "SHADOW",
+    "action": "BUY index addition (+5d)",
+    "ticker": "SN",
+    "dollars": 31.98,
+    "note": "first seen 2026-12-02"
    }
   ],
   "shadow_info": {
@@ -4231,13 +4243,13 @@
   },
   "tom": {
    "start_date": "2026-10-05",
-   "trading_days": 45,
-   "value": 93869.32,
-   "return": -0.061307,
-   "voo_same_period": -0.065195,
-   "vs_voo": 0.003889
+   "trading_days": 46,
+   "value": 93897.52,
+   "return": -0.061025,
+   "voo_same_period": -0.064915,
+   "vs_voo": 0.00389
   },
-  "system_vs_sp500tr": -0.001683,
+  "system_vs_sp500tr": -0.001676,
   "shadow_tilts": {
    "most_overweight": {
     "APO": 1.125,
