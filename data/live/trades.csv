@@ -40,3 +40,5 @@ date,portfolio,action,ticker,dollars,note
 2026-12-08,SHADOW,SCHEDULE buy +5 trading days,SMDS,0,rule I3
 2026-12-09,SYSTEM,BUY index addition (+5d),SN,31.93,first seen 2026-12-02
 2026-12-09,SHADOW,BUY index addition (+5d),SN,31.98,first seen 2026-12-02
+2026-12-11,SYSTEM,BUY index addition (+5d),RKT,22.13,first seen 2026-12-04
+2026-12-11,SHADOW,BUY index addition (+5d),RKT,22.17,first seen 2026-12-04
