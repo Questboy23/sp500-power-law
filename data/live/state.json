@@ -1,8 +1,8 @@
 {
  "start_date": "2026-09-30",
  "note": "SYSTEM = S&P 500 + rule I3; SHADOW = LIVE_SHADOW (failed gate)",
- "weights_asof": "11-Dec-2026",
- "last_mark": "2026-12-14",
+ "weights_asof": "14-Dec-2026",
+ "last_mark": "2026-12-15",
  "universe": [
   "A",
   "AAPL",
@@ -2045,7 +2045,7 @@
    "costs": 0.0
   },
   "TOM": {
-   "value": 90364.80112297942,
+   "value": 89237.0385150152,
    "start": "2026-10-05",
    "on": false,
    "costs": 37.98051509763929,
