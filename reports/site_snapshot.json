@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T17:30:10",
+ "generated_at": "2026-12-21T19:30:11",
  "data_grade": "free-data grade (CRSP extract via Kaggle re-upload, 1926-2024; Yahoo 2025+; FIAM/JKP characteristics 2000-2023; SEC EDGAR)",
  "verdict": {
   "headline": "Nothing beat the S&P 500 well enough to use, so the system holds the S&P 500.",
@@ -3456,9 +3456,9 @@
  "live": {
   "started": true,
   "start_date": "2026-09-30",
-  "last_mark": "2026-12-18",
-  "trading_days": 56,
-  "weights_asof": "17-Dec-2026",
+  "last_mark": "2026-12-21",
+  "trading_days": 57,
+  "weights_asof": "18-Dec-2026",
   "marks": [
    {
     "date": "2026-09-30",
@@ -3915,107 +3915,57 @@
     "VOO": 95696.72,
     "SP500TR": 95676.91,
     "TOM": 94548.8
+   },
+   {
+    "date": "2026-12-21",
+    "SYSTEM": 96090.71,
+    "SHADOW": 96217.31,
+    "VOO": 96245.19,
+    "SP500TR": 96309.71,
+    "TOM": 95090.69
    }
   ],
   "returns": {
-   "SYSTEM": -0.045358,
-   "SHADOW": -0.044223,
-   "VOO": -0.043033,
-   "SP500TR": -0.043231
+   "SYSTEM": -0.039093,
+   "SHADOW": -0.037827,
+   "VOO": -0.037548,
+   "SP500TR": -0.036903
   },
   "vs_voo": {
-   "SYSTEM": -0.002325,
-   "SHADOW": -0.00119
+   "SYSTEM": -0.001545,
+   "SHADOW": -0.000279
   },
   "values": {
-   "SYSTEM": 95464.23,
-   "SHADOW": 95577.67,
-   "VOO": 95696.72,
-   "SP500TR": 95676.91
+   "SYSTEM": 96090.71,
+   "SHADOW": 96217.31,
+   "VOO": 96245.19,
+   "SP500TR": 96309.71
   },
   "costs": {
-   "SYSTEM": 0.534398,
-   "SHADOW": 0.523926,
+   "SYSTEM": 0.554845,
+   "SHADOW": 0.544446,
    "VOO": 0.0,
    "TOM": 37.980515
   },
   "pending_adds": {
-   "SYSTEM": {},
-   "SHADOW": {},
+   "SYSTEM": {
+    "LNG": "2026-12-21",
+    "ROIV": "2026-12-21"
+   },
+   "SHADOW": {
+    "LNG": "2026-12-21",
+    "ROIV": "2026-12-21"
+   },
    "VOO": {},
    "TOM": {}
   },
   "n_holdings": {
-   "SYSTEM": 503,
-   "SHADOW": 503,
+   "SYSTEM": 501,
+   "SHADOW": 501,
    "VOO": 1,
    "TOM": 1
   },
   "trades": [
-   {
-    "date": "2026-10-05",
-    "portfolio": "SYSTEM",
-    "action": "SCHEDULE buy +5 trading days",
-    "ticker": "VYLR",
-    "dollars": 0.0,
-    "note": "rule I3"
-   },
-   {
-    "date": "2026-10-05",
-    "portfolio": "SHADOW",
-    "action": "SCHEDULE buy +5 trading days",
-    "ticker": "VYLR",
-    "dollars": 0.0,
-    "note": "rule I3"
-   },
-   {
-    "date": "2026-10-06",
-    "portfolio": "SYSTEM",
-    "action": "SELL index deletion",
-    "ticker": "CTVA",
-    "dollars": 14.08,
-    "note": null
-   },
-   {
-    "date": "2026-10-06",
-    "portfolio": "SYSTEM",
-    "action": "SELL index deletion",
-    "ticker": "PSKY",
-    "dollars": 7.8,
-    "note": null
-   },
-   {
-    "date": "2026-10-06",
-    "portfolio": "SYSTEM",
-    "action": "SELL index deletion",
-    "ticker": "WBD",
-    "dollars": 117.2,
-    "note": null
-   },
-   {
-    "date": "2026-10-06",
-    "portfolio": "SYSTEM",
-    "action": "SCHEDULE buy +5 trading days",
-    "ticker": "SKYD",
-    "dollars": 0.0,
-    "note": "rule I3"
-   },
-   {
-    "date": "2026-10-06",
-    "portfolio": "SYSTEM",
-    "action": "SCHEDULE buy +5 trading days",
-    "ticker": "TWLO",
-    "dollars": 0.0,
-    "note": "rule I3"
-   },
-   {
-    "date": "2026-10-06",
-    "portfolio": "SHADOW",
-    "action": "SELL index deletion",
-    "ticker": "CTVA",
-    "dollars": 13.6,
-    "note": null
-   },
    {
     "date": "2026-10-06",
     "portfolio": "SHADOW",
@@ -4271,6 +4221,70 @@
     "ticker": "RKT",
     "dollars": 22.17,
     "note": "first seen 2026-12-04"
+   },
+   {
+    "date": "2026-12-21",
+    "portfolio": "SYSTEM",
+    "action": "SELL index deletion",
+    "ticker": "ARE",
+    "dollars": 9.39,
+    "note": null
+   },
+   {
+    "date": "2026-12-21",
+    "portfolio": "SYSTEM",
+    "action": "SELL index deletion",
+    "ticker": "MOS",
+    "dollars": 11.05,
+    "note": null
+   },
+   {
+    "date": "2026-12-21",
+    "portfolio": "SYSTEM",
+    "action": "SCHEDULE buy +5 trading days",
+    "ticker": "LNG",
+    "dollars": 0.0,
+    "note": "rule I3"
+   },
+   {
+    "date": "2026-12-21",
+    "portfolio": "SYSTEM",
+    "action": "SCHEDULE buy +5 trading days",
+    "ticker": "ROIV",
+    "dollars": 0.0,
+    "note": "rule I3"
+   },
+   {
+    "date": "2026-12-21",
+    "portfolio": "SHADOW",
+    "action": "SELL index deletion",
+    "ticker": "ARE",
+    "dollars": 9.28,
+    "note": null
+   },
+   {
+    "date": "2026-12-21",
+    "portfolio": "SHADOW",
+    "action": "SELL index deletion",
+    "ticker": "MOS",
+    "dollars": 11.24,
+    "note": null
+   },
+   {
+    "date": "2026-12-21",
+    "portfolio": "SHADOW",
+    "action": "SCHEDULE buy +5 trading days",
+    "ticker": "LNG",
+    "dollars": 0.0,
+    "note": "rule I3"
+   },
+   {
+    "date": "2026-12-21",
+    "portfolio": "SHADOW",
+    "action": "SCHEDULE buy +5 trading days",
+    "ticker": "ROIV",
+    "dollars": 0.0,
+    "note": "rule I3"
    }
   ],
   "shadow_info": {
@@ -4295,13 +4309,13 @@
   },
   "tom": {
    "start_date": "2026-10-05",
-   "trading_days": 53,
-   "value": 94548.8,
-   "return": -0.054512,
-   "voo_same_period": -0.058429,
-   "vs_voo": 0.003917
+   "trading_days": 54,
+   "value": 95090.69,
+   "return": -0.049093,
+   "voo_same_period": -0.053032,
+   "vs_voo": 0.003939
   },
-  "system_vs_sp500tr": -0.002127,
+  "system_vs_sp500tr": -0.00219,
   "shadow_tilts": {
    "most_overweight": {
     "APO": 1.125,

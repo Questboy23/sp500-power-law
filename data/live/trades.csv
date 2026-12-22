@@ -42,3 +42,11 @@ date,portfolio,action,ticker,dollars,note
 2026-12-09,SHADOW,BUY index addition (+5d),SN,31.98,first seen 2026-12-02
 2026-12-11,SYSTEM,BUY index addition (+5d),RKT,22.13,first seen 2026-12-04
 2026-12-11,SHADOW,BUY index addition (+5d),RKT,22.17,first seen 2026-12-04
+2026-12-21,SYSTEM,SELL index deletion,ARE,9.39,
+2026-12-21,SYSTEM,SELL index deletion,MOS,11.05,
+2026-12-21,SYSTEM,SCHEDULE buy +5 trading days,LNG,0.0,rule I3
+2026-12-21,SYSTEM,SCHEDULE buy +5 trading days,ROIV,0.0,rule I3
+2026-12-21,SHADOW,SELL index deletion,ARE,9.28,
+2026-12-21,SHADOW,SELL index deletion,MOS,11.24,
+2026-12-21,SHADOW,SCHEDULE buy +5 trading days,LNG,0.0,rule I3
+2026-12-21,SHADOW,SCHEDULE buy +5 trading days,ROIV,0.0,rule I3
