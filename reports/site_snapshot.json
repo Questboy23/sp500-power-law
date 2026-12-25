@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T22:30:15",
+ "generated_at": "2026-12-24T19:30:26",
  "data_grade": "free-data grade (CRSP extract via Kaggle re-upload, 1926-2024; Yahoo 2025+; FIAM/JKP characteristics 2000-2023; SEC EDGAR)",
  "verdict": {
   "headline": "Nothing beat the S&P 500 well enough to use, so the system holds the S&P 500.",
@@ -3456,9 +3456,9 @@
  "live": {
   "started": true,
   "start_date": "2026-09-30",
-  "last_mark": "2026-12-22",
-  "trading_days": 58,
-  "weights_asof": "22-Dec-2026",
+  "last_mark": "2026-12-24",
+  "trading_days": 60,
+  "weights_asof": "23-Dec-2026",
   "marks": [
    {
     "date": "2026-09-30",
@@ -3931,23 +3931,39 @@
     "VOO": 95878.81,
     "SP500TR": 95902.89,
     "TOM": 94728.71
+   },
+   {
+    "date": "2026-12-23",
+    "SYSTEM": 96487.27,
+    "SHADOW": 96634.28,
+    "VOO": 96658.79,
+    "SP500TR": 96696.29,
+    "TOM": 95499.33
+   },
+   {
+    "date": "2026-12-24",
+    "SYSTEM": 97176.92,
+    "SHADOW": 97330.39,
+    "VOO": 97415.87,
+    "SP500TR": 97388.63,
+    "TOM": 96247.33
    }
   ],
   "returns": {
-   "SYSTEM": -0.043066,
-   "SHADOW": -0.041654,
-   "VOO": -0.041212,
-   "SP500TR": -0.040971
+   "SYSTEM": -0.028231,
+   "SHADOW": -0.026696,
+   "VOO": -0.025841,
+   "SP500TR": -0.026114
   },
   "vs_voo": {
-   "SYSTEM": -0.001854,
-   "SHADOW": -0.000442
+   "SYSTEM": -0.002389,
+   "SHADOW": -0.000855
   },
   "values": {
-   "SYSTEM": 95693.43,
-   "SHADOW": 95834.63,
-   "VOO": 95878.81,
-   "SP500TR": 95902.89
+   "SYSTEM": 97176.92,
+   "SHADOW": 97330.39,
+   "VOO": 97415.87,
+   "SP500TR": 97388.63
   },
   "costs": {
    "SYSTEM": 0.554845,
@@ -4317,13 +4333,13 @@
   },
   "tom": {
    "start_date": "2026-10-05",
-   "trading_days": 55,
-   "value": 94728.71,
-   "return": -0.052713,
-   "voo_same_period": -0.056637,
-   "vs_voo": 0.003924
+   "trading_days": 57,
+   "value": 96247.33,
+   "return": -0.037527,
+   "voo_same_period": -0.041514,
+   "vs_voo": 0.003987
   },
-  "system_vs_sp500tr": -0.002095,
+  "system_vs_sp500tr": -0.002117,
   "shadow_tilts": {
    "most_overweight": {
     "APO": 1.125,
