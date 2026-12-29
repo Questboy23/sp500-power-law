@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T17:30:11",
+ "generated_at": "2026-12-28T19:30:10",
  "data_grade": "free-data grade (CRSP extract via Kaggle re-upload, 1926-2024; Yahoo 2025+; FIAM/JKP characteristics 2000-2023; SEC EDGAR)",
  "verdict": {
   "headline": "Nothing beat the S&P 500 well enough to use, so the system holds the S&P 500.",
@@ -3456,9 +3456,9 @@
  "live": {
   "started": true,
   "start_date": "2026-09-30",
-  "last_mark": "2026-12-24",
-  "trading_days": 60,
-  "weights_asof": "23-Dec-2026",
+  "last_mark": "2026-12-28",
+  "trading_days": 61,
+  "weights_asof": "24-Dec-2026",
   "marks": [
    {
     "date": "2026-09-30",
@@ -3947,27 +3947,35 @@
     "VOO": 97415.87,
     "SP500TR": 97388.63,
     "TOM": 96247.33
+   },
+   {
+    "date": "2026-12-28",
+    "SYSTEM": 97025.64,
+    "SHADOW": 97183.4,
+    "VOO": 97206.92,
+    "SP500TR": 97236.78,
+    "TOM": 96040.88
    }
   ],
   "returns": {
-   "SYSTEM": -0.028231,
-   "SHADOW": -0.026696,
-   "VOO": -0.025841,
-   "SP500TR": -0.026114
+   "SYSTEM": -0.029744,
+   "SHADOW": -0.028166,
+   "VOO": -0.027931,
+   "SP500TR": -0.027632
   },
   "vs_voo": {
-   "SYSTEM": -0.002389,
-   "SHADOW": -0.000855
+   "SYSTEM": -0.001813,
+   "SHADOW": -0.000235
   },
   "values": {
-   "SYSTEM": 97176.92,
-   "SHADOW": 97330.39,
-   "VOO": 97415.87,
-   "SP500TR": 97388.63
+   "SYSTEM": 97025.64,
+   "SHADOW": 97183.4,
+   "VOO": 97206.92,
+   "SP500TR": 97236.78
   },
   "costs": {
-   "SYSTEM": 0.554845,
-   "SHADOW": 0.544446,
+   "SYSTEM": 2.252205,
+   "SHADOW": 2.235069,
    "VOO": 0.0,
    "TOM": 37.980515
   },
@@ -3990,22 +3998,6 @@
    "TOM": 1
   },
   "trades": [
-   {
-    "date": "2026-10-06",
-    "portfolio": "SHADOW",
-    "action": "SELL index deletion",
-    "ticker": "PSKY",
-    "dollars": 6.93,
-    "note": null
-   },
-   {
-    "date": "2026-10-06",
-    "portfolio": "SHADOW",
-    "action": "SELL index deletion",
-    "ticker": "WBD",
-    "dollars": 101.66,
-    "note": null
-   },
    {
     "date": "2026-10-06",
     "portfolio": "SHADOW",
@@ -4309,6 +4301,22 @@
     "ticker": "ROIV",
     "dollars": 0.0,
     "note": "rule I3"
+   },
+   {
+    "date": "2026-12-28",
+    "portfolio": "SYSTEM",
+    "action": "QUARTERLY TRUE-UP",
+    "ticker": null,
+    "dollars": 1697.36,
+    "note": "cost 1.70"
+   },
+   {
+    "date": "2026-12-28",
+    "portfolio": "SHADOW",
+    "action": "QUARTERLY TRUE-UP",
+    "ticker": null,
+    "dollars": 1690.62,
+    "note": "cost 1.69"
    }
   ],
   "shadow_info": {
@@ -4333,13 +4341,13 @@
   },
   "tom": {
    "start_date": "2026-10-05",
-   "trading_days": 57,
-   "value": 96247.33,
-   "return": -0.037527,
-   "voo_same_period": -0.041514,
-   "vs_voo": 0.003987
+   "trading_days": 58,
+   "value": 96040.88,
+   "return": -0.039591,
+   "voo_same_period": -0.04357,
+   "vs_voo": 0.003979
   },
-  "system_vs_sp500tr": -0.002117,
+  "system_vs_sp500tr": -0.002111,
   "shadow_tilts": {
    "most_overweight": {
     "APO": 1.125,
