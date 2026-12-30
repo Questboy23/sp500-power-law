@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T17:30:13",
+ "generated_at": "2026-12-29T19:30:10",
  "data_grade": "free-data grade (CRSP extract via Kaggle re-upload, 1926-2024; Yahoo 2025+; FIAM/JKP characteristics 2000-2023; SEC EDGAR)",
  "verdict": {
   "headline": "Nothing beat the S&P 500 well enough to use, so the system holds the S&P 500.",
@@ -3456,9 +3456,9 @@
  "live": {
   "started": true,
   "start_date": "2026-09-30",
-  "last_mark": "2026-12-28",
-  "trading_days": 61,
-  "weights_asof": "24-Dec-2026",
+  "last_mark": "2026-12-29",
+  "trading_days": 62,
+  "weights_asof": "28-Dec-2026",
   "marks": [
    {
     "date": "2026-09-30",
@@ -3955,81 +3955,51 @@
     "VOO": 97206.92,
     "SP500TR": 97236.78,
     "TOM": 96040.88
+   },
+   {
+    "date": "2026-12-29",
+    "SYSTEM": 96691.83,
+    "SHADOW": 96854.78,
+    "VOO": 96870.6,
+    "SP500TR": 96903.16,
+    "TOM": 95708.6
    }
   ],
   "returns": {
-   "SYSTEM": -0.029744,
-   "SHADOW": -0.028166,
-   "VOO": -0.027931,
-   "SP500TR": -0.027632
+   "SYSTEM": -0.033082,
+   "SHADOW": -0.031452,
+   "VOO": -0.031294,
+   "SP500TR": -0.030968
   },
   "vs_voo": {
-   "SYSTEM": -0.001813,
-   "SHADOW": -0.000235
+   "SYSTEM": -0.001788,
+   "SHADOW": -0.000158
   },
   "values": {
-   "SYSTEM": 97025.64,
-   "SHADOW": 97183.4,
-   "VOO": 97206.92,
-   "SP500TR": 97236.78
+   "SYSTEM": 96691.83,
+   "SHADOW": 96854.78,
+   "VOO": 96870.6,
+   "SP500TR": 96903.16
   },
   "costs": {
-   "SYSTEM": 2.252205,
-   "SHADOW": 2.235069,
+   "SYSTEM": 2.385292,
+   "SHADOW": 2.36838,
    "VOO": 0.0,
    "TOM": 37.980515
   },
   "pending_adds": {
-   "SYSTEM": {
-    "LNG": "2026-12-21",
-    "ROIV": "2026-12-21"
-   },
-   "SHADOW": {
-    "LNG": "2026-12-21",
-    "ROIV": "2026-12-21"
-   },
+   "SYSTEM": {},
+   "SHADOW": {},
    "VOO": {},
    "TOM": {}
   },
   "n_holdings": {
-   "SYSTEM": 501,
-   "SHADOW": 501,
+   "SYSTEM": 503,
+   "SHADOW": 503,
    "VOO": 1,
    "TOM": 1
   },
   "trades": [
-   {
-    "date": "2026-10-06",
-    "portfolio": "SHADOW",
-    "action": "SCHEDULE buy +5 trading days",
-    "ticker": "SKYD",
-    "dollars": 0.0,
-    "note": "rule I3"
-   },
-   {
-    "date": "2026-10-06",
-    "portfolio": "SHADOW",
-    "action": "SCHEDULE buy +5 trading days",
-    "ticker": "TWLO",
-    "dollars": 0.0,
-    "note": "rule I3"
-   },
-   {
-    "date": "2026-10-12",
-    "portfolio": "SYSTEM",
-    "action": "BUY index addition (+5d)",
-    "ticker": "VYLR",
-    "dollars": 74.43,
-    "note": "first seen 2026-10-05"
-   },
-   {
-    "date": "2026-10-12",
-    "portfolio": "SHADOW",
-    "action": "BUY index addition (+5d)",
-    "ticker": "VYLR",
-    "dollars": 74.48,
-    "note": "first seen 2026-10-05"
-   },
    {
     "date": "2026-10-13",
     "portfolio": "SYSTEM",
@@ -4317,6 +4287,38 @@
     "ticker": null,
     "dollars": 1690.62,
     "note": "cost 1.69"
+   },
+   {
+    "date": "2026-12-29",
+    "portfolio": "SYSTEM",
+    "action": "BUY index addition (+5d)",
+    "ticker": "LNG",
+    "dollars": 97.04,
+    "note": "first seen 2026-12-21"
+   },
+   {
+    "date": "2026-12-29",
+    "portfolio": "SYSTEM",
+    "action": "BUY index addition (+5d)",
+    "ticker": "ROIV",
+    "dollars": 36.05,
+    "note": "first seen 2026-12-21"
+   },
+   {
+    "date": "2026-12-29",
+    "portfolio": "SHADOW",
+    "action": "BUY index addition (+5d)",
+    "ticker": "LNG",
+    "dollars": 97.21,
+    "note": "first seen 2026-12-21"
+   },
+   {
+    "date": "2026-12-29",
+    "portfolio": "SHADOW",
+    "action": "BUY index addition (+5d)",
+    "ticker": "ROIV",
+    "dollars": 36.11,
+    "note": "first seen 2026-12-21"
    }
   ],
   "shadow_info": {
@@ -4341,13 +4343,13 @@
   },
   "tom": {
    "start_date": "2026-10-05",
-   "trading_days": 58,
-   "value": 96040.88,
-   "return": -0.039591,
-   "voo_same_period": -0.04357,
-   "vs_voo": 0.003979
+   "trading_days": 59,
+   "value": 95708.6,
+   "return": -0.042914,
+   "voo_same_period": -0.046879,
+   "vs_voo": 0.003965
   },
-  "system_vs_sp500tr": -0.002111,
+  "system_vs_sp500tr": -0.002113,
   "shadow_tilts": {
    "most_overweight": {
     "APO": 1.125,
