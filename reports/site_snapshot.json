@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T17:30:12",
+ "generated_at": "2026-12-31T19:30:14",
  "data_grade": "free-data grade (CRSP extract via Kaggle re-upload, 1926-2024; Yahoo 2025+; FIAM/JKP characteristics 2000-2023; SEC EDGAR)",
  "verdict": {
   "headline": "Nothing beat the S&P 500 well enough to use, so the system holds the S&P 500.",
@@ -3456,9 +3456,9 @@
  "live": {
   "started": true,
   "start_date": "2026-09-30",
-  "last_mark": "2026-12-30",
-  "trading_days": 63,
-  "weights_asof": "29-Dec-2026",
+  "last_mark": "2026-12-31",
+  "trading_days": 64,
+  "weights_asof": "30-Dec-2026",
   "marks": [
    {
     "date": "2026-09-30",
@@ -3971,29 +3971,37 @@
     "VOO": 96010.47,
     "SP500TR": 96091.29,
     "TOM": 94858.79
+   },
+   {
+    "date": "2026-12-31",
+    "SYSTEM": 95031.61,
+    "SHADOW": 95191.53,
+    "VOO": 95173.25,
+    "SP500TR": 95237.47,
+    "TOM": 93601.99
    }
   ],
   "returns": {
-   "SYSTEM": -0.041167,
-   "SHADOW": -0.03957,
-   "VOO": -0.039895,
-   "SP500TR": -0.039087
+   "SYSTEM": -0.049684,
+   "SHADOW": -0.048085,
+   "VOO": -0.048268,
+   "SP500TR": -0.047625
   },
   "vs_voo": {
-   "SYSTEM": -0.001271,
-   "SHADOW": 0.000325
+   "SYSTEM": -0.001416,
+   "SHADOW": 0.000183
   },
   "values": {
-   "SYSTEM": 95883.32,
-   "SHADOW": 96043.02,
-   "VOO": 96010.47,
-   "SP500TR": 96091.29
+   "SYSTEM": 95031.61,
+   "SHADOW": 95191.53,
+   "VOO": 95173.25,
+   "SP500TR": 95237.47
   },
   "costs": {
    "SYSTEM": 2.385292,
    "SHADOW": 2.36838,
    "VOO": 0.0,
-   "TOM": 37.980515
+   "TOM": 47.340714
   },
   "pending_adds": {
    "SYSTEM": {},
@@ -4351,13 +4359,13 @@
   },
   "tom": {
    "start_date": "2026-10-05",
-   "trading_days": 60,
-   "value": 94858.79,
-   "return": -0.051412,
-   "voo_same_period": -0.055342,
-   "vs_voo": 0.00393
+   "trading_days": 61,
+   "value": 93601.99,
+   "return": -0.06398,
+   "voo_same_period": -0.063579,
+   "vs_voo": -0.000401
   },
-  "system_vs_sp500tr": -0.00208,
+  "system_vs_sp500tr": -0.002059,
   "shadow_tilts": {
    "most_overweight": {
     "APO": 1.125,
